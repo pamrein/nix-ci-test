@@ -75,9 +75,7 @@
     };
 
     # This is the rolling nixpkgs with what devenv was tested.
-    nixpkgs-devenv = {
-      url = "github:cachix/devenv-nixpkgs?ref=rolling";
-    };
+    nixpkgs-devenv.url = "github:cachix/devenv-nixpkgs/256551e45f6303e142ab4a98be1bf243feb77dc0";
 
     # To build a base image with Nix.
     nix = {
