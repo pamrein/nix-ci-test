@@ -17,8 +17,8 @@ runs:
       with:
         nix: false
         paths: ~/.cache/nix
-        primary-key: nix-inputs-${{ runner.os }}-${{ hashFiles('tools/nix/flake.lock') }}
-        restore-prefixes-first-match: nix-inputs-${{ runner.os }}-
+        primary-key: nix-inputs-v2-${{ runner.os }}-${{ github.job }}$-{{ hashFiles('tools/nix/flake.lock') }}
+        restore-prefixes-first-match: nix-inputs-v2-${{ runner.os }}-{{ github.job }}
 
     # Make sure ~/.cache belongs to the runner user (uv writes ~/.cache/uv)
     - name: own home cache
